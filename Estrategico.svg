@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300.28 300.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: red;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 17px;
+      }
+    </style>
+  </defs>
+  <g id="iconos">
+    <g id="Estrategico">
+      <g>
+        <circle class="cls-1" cx="150.14" cy="150.14" r="115.33"/>
+        <line class="cls-1" x1="151.64" y1="55.71" x2="151.64" y2="8.5"/>
+        <line class="cls-1" x1="244.57" y1="150.14" x2="291.78" y2="150.14"/>
+        <line class="cls-1" x1="150.88" y1="244.57" x2="150.88" y2="291.78"/>
+        <line class="cls-1" x1="55.71" y1="150.39" x2="8.5" y2="150.39"/>
+        <polyline class="cls-1" points="90.37 117.54 90.37 90.56 116.88 90.56"/>
+        <polyline class="cls-1" points="182.75 90.37 209.72 90.37 209.72 116.88"/>
+        <polyline class="cls-1" points="209.92 182.75 209.92 209.72 183.41 209.72"/>
+        <polyline class="cls-1" points="117.54 209.92 90.56 209.92 90.56 183.41"/>
+      </g>
+    </g>
+  </g>
+</svg>
